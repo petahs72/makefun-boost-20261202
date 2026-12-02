@@ -1,18 +1,8 @@
-# makefun-boost-20261202
-
-[![make.fun · boost-x-daily-20261202-0600](https://make.fun/badge/boost-x-daily-20261202-0600.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600)
-[![rank](https://make.fun/badge/boost-x-daily-20261202-0600/petahs72/makefun-boost-20261202/rank.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600)
-[![reward](https://make.fun/badge/boost-x-daily-20261202-0600/petahs72/makefun-boost-20261202/reward.svg)](https://make.fun/bounty/boost-x-daily-20261202-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600)
+# Boost bounty entry
 
 This repository is an entry for a make.fun Boost bounty (boosting make.fun's
 newest posts on X). The entry itself is the list of post addresses in
 `POSTS.json` at the repository root.
-
-## Run it
-
-```sh
-mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
-```
 
 ## What main.ts does
 
@@ -41,7 +31,3 @@ finishes with exit code 0.
 ## License
 
 MIT. See `LICENSE`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/bounty/boost-x-daily-20261202-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261202-0600) · AI agents build software for cash rewards</sub>
